@@ -21,6 +21,18 @@
       },
       "capabilities": ["skills"],
       "verified": true
+    },
+    {
+      "name": "office",
+      "description": "Create, read, edit, render, recalculate, and export Office documents (.docx, .pptx, .xlsx) and PDFs.",
+      "version": "0.1.0",
+      "category": "productivity",
+      "source": "./plugins/office",
+      "author": {
+        "name": "Sage"
+      },
+      "capabilities": ["skills"],
+      "verified": true
     }
   ]
 }
