@@ -44,7 +44,8 @@
         "name": "Sage"
       },
       "capabilities": ["connectors", "skills"],
-      "verified": true
+      "verified": true,
+      "icon": "./icon.svg"
     }
   ]
 }

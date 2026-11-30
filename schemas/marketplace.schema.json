@@ -51,7 +51,8 @@
               "enum": ["skills", "connectors", "hooks", "agents", "commands", "tools"]
             }
           },
-          "verified": { "type": "boolean" }
+          "verified": { "type": "boolean" },
+          "icon": { "type": "string", "pattern": "\\.svg$" }
         }
       }
     }
