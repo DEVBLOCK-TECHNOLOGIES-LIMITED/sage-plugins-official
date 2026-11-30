@@ -33,6 +33,18 @@
       },
       "capabilities": ["skills"],
       "verified": true
+    },
+    {
+      "name": "context7",
+      "description": "Up-to-date library documentation and code examples via the Context7 MCP connector.",
+      "version": "0.1.0",
+      "category": "development",
+      "source": "./plugins/context7",
+      "author": {
+        "name": "Sage"
+      },
+      "capabilities": ["connectors", "skills"],
+      "verified": true
     }
   ]
 }

@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schemas/plugin.schema.json",
+  "name": "context7",
+  "description": "Up-to-date library documentation and code examples via the Context7 MCP connector and docs skill.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Sage",
+    "url": "https://sage.ai"
+  },
+  "license": "MIT",
+  "keywords": ["connectors", "mcp", "documentation", "skills"]
+}
