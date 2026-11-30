@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schemas/plugin.schema.json",
+  "name": "hello-sage",
+  "description": "Starter official plugin demonstrating the Sage plugin manifest and skill layout.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Sage",
+    "url": "https://sage.ai"
+  },
+  "license": "MIT",
+  "keywords": ["starter", "skills"]
+}

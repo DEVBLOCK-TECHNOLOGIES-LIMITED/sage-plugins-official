@@ -1,0 +1,26 @@
+{
+  "$schema": "../schemas/marketplace.schema.json",
+  "name": "sage-plugins-official",
+  "owner": {
+    "name": "Sage",
+    "url": "https://sage.ai"
+  },
+  "metadata": {
+    "description": "Official first-party plugins for Sage.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "hello-sage",
+      "description": "Starter official plugin demonstrating the Sage plugin manifest and skill layout.",
+      "version": "0.1.0",
+      "category": "productivity",
+      "source": "./plugins/hello-sage",
+      "author": {
+        "name": "Sage"
+      },
+      "capabilities": ["skills"],
+      "verified": true
+    }
+  ]
+}
