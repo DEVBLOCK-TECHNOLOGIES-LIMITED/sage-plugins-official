@@ -5,4 +5,4 @@ description: Starter official skill that introduces how Sage plugins and skills 
 
 # Hello Sage
 
-When invoked, briefly explain that Sage plugins can bundle skills, MCP connectors, hooks, and agents under a single `.sage-plugin/plugin.json` manifest.
+When invoked, explain that Sage plugin manifests describe plugin metadata and bundled assets. The official catalog currently demonstrates skills, and Context7 also provides an MCP connector. Capability labels alone do not add runtime support; lifecycle hooks are not accepted as official marketplace contributions. Sage App has separate experimental Claude Code and Codex hook bridge packages.

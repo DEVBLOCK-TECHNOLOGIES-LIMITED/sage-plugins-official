@@ -48,7 +48,7 @@
             "type": "array",
             "items": {
               "type": "string",
-              "enum": ["skills", "connectors", "hooks", "agents", "commands", "tools"]
+              "enum": ["skills", "connectors", "agents", "commands", "tools"]
             }
           },
           "verified": { "type": "boolean" },

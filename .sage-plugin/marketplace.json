@@ -2,8 +2,8 @@
   "$schema": "../schemas/marketplace.schema.json",
   "name": "sage-plugins-official",
   "owner": {
-    "name": "Sage",
-    "url": "https://sage.ai"
+    "name": "DevBlock Technologies",
+    "url": "https://www.devblocktechnologies.com"
   },
   "metadata": {
     "description": "Official first-party plugins for Sage.",
@@ -17,23 +17,38 @@
       "category": "productivity",
       "source": "./plugins/hello-sage",
       "author": {
-        "name": "Sage"
+        "name": "DevBlock Technologies",
+        "url": "https://www.devblocktechnologies.com"
       },
       "capabilities": ["skills"],
       "verified": true
     },
     {
       "name": "context7",
-      "description": "Up-to-date library documentation and code examples via the Context7 MCP connector.",
+      "description": "Up-to-date library documentation and code examples via the Context7 MCP connector and docs skill.",
       "version": "0.1.0",
       "category": "development",
       "source": "./plugins/context7",
       "author": {
-        "name": "Sage"
+        "name": "DevBlock Technologies",
+        "url": "https://www.devblocktechnologies.com"
       },
       "capabilities": ["connectors", "skills"],
       "verified": true,
       "icon": "./icon.svg"
+    },
+    {
+      "name": "sage-motion",
+      "description": "Improves animated vector artwork with clear motion direction, purposeful movement, seamless loops, and reduced-motion support.",
+      "version": "0.1.0",
+      "category": "design",
+      "source": "./plugins/sage-motion",
+      "author": {
+        "name": "DevBlock Technologies",
+        "url": "https://www.devblocktechnologies.com"
+      },
+      "capabilities": ["skills"],
+      "verified": true
     }
   ]
 }
