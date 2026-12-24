@@ -11,19 +11,6 @@
   },
   "plugins": [
     {
-      "name": "hello-sage",
-      "description": "Starter official plugin demonstrating the Sage plugin manifest and skill layout.",
-      "version": "0.1.0",
-      "category": "productivity",
-      "source": "./plugins/hello-sage",
-      "author": {
-        "name": "DevBlock Technologies",
-        "url": "https://www.devblocktechnologies.com"
-      },
-      "capabilities": ["skills"],
-      "verified": true
-    },
-    {
       "name": "context7",
       "description": "Up-to-date library documentation and code examples via the Context7 MCP connector and docs skill.",
       "version": "0.1.0",
@@ -36,19 +23,6 @@
       "capabilities": ["connectors", "skills"],
       "verified": true,
       "icon": "./icon.svg"
-    },
-    {
-      "name": "sage-motion",
-      "description": "Improves animated vector artwork with clear motion direction, purposeful movement, seamless loops, and reduced-motion support.",
-      "version": "0.1.0",
-      "category": "design",
-      "source": "./plugins/sage-motion",
-      "author": {
-        "name": "DevBlock Technologies",
-        "url": "https://www.devblocktechnologies.com"
-      },
-      "capabilities": ["skills"],
-      "verified": true
     }
   ]
 }
