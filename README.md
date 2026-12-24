@@ -19,9 +19,18 @@ plugins/
     skills/               # Optional SKILL.md folders
     .mcp.json             # Optional MCP server definitions
     agents/               # Optional subagent definitions
+    README.md             # What the plugin does and how to use it
 scripts/
   validate.mjs            # Validates marketplace and plugin manifests
 ```
+
+## Plugin authoring
+
+Each official plugin should have a `README.md` that explains its purpose, included skills or connectors, setup requirements, and any limits users should know before installing. Keep the plugin folder focused on components Sage currently supports. A capability label describes what is present; it does not enable runtime features by itself.
+
+Treat a published plugin `name` as a stable install identifier. If its presentation needs to change, update its description or display copy while keeping the name the same. Renaming a published plugin can disconnect existing installs and references.
+
+Before adding a plugin, check whether it depends on remote services, credentials, local processes, or setup steps the Sage install flow cannot currently handle. Put those requirements in its README and do not present a connector as ready to use when Sage cannot configure its required authentication.
 
 ## Validation
 

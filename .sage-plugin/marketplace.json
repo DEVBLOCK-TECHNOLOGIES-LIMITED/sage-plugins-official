@@ -23,6 +23,84 @@
       "capabilities": ["connectors", "skills"],
       "verified": true,
       "icon": "./icon.svg"
+    },
+    {
+      "name": "sage-accessibility",
+      "description": "Review and improve web interface accessibility with practical WCAG 2.2 checks and keyboard-first interaction guidance.",
+      "version": "0.1.0",
+      "category": "development",
+      "source": "./plugins/sage-accessibility",
+      "author": {
+        "name": "DevBlock Technologies",
+        "url": "https://www.devblocktechnologies.com"
+      },
+      "capabilities": ["skills"],
+      "verified": true
+    },
+    {
+      "name": "sage-frontend-design",
+      "description": "Design and build polished, distinctive web interfaces that fit the product, audience, and existing codebase.",
+      "version": "0.1.0",
+      "category": "design",
+      "source": "./plugins/sage-frontend-design",
+      "author": {
+        "name": "DevBlock Technologies",
+        "url": "https://www.devblocktechnologies.com"
+      },
+      "capabilities": ["skills"],
+      "verified": true
+    },
+    {
+      "name": "sage-feature-development",
+      "description": "Plan and implement codebase features through focused discovery, design, incremental changes, and review.",
+      "version": "0.1.0",
+      "category": "development",
+      "source": "./plugins/sage-feature-development",
+      "author": {
+        "name": "DevBlock Technologies",
+        "url": "https://www.devblocktechnologies.com"
+      },
+      "capabilities": ["skills"],
+      "verified": true
+    },
+    {
+      "name": "sage-code-review",
+      "description": "Review code changes for concrete bugs, regressions, security risks, and maintainability issues with evidence-based findings.",
+      "version": "0.1.0",
+      "category": "development",
+      "source": "./plugins/sage-code-review",
+      "author": {
+        "name": "DevBlock Technologies",
+        "url": "https://www.devblocktechnologies.com"
+      },
+      "capabilities": ["skills"],
+      "verified": true
+    },
+    {
+      "name": "sage-project-guidance",
+      "description": "Audit and improve repository guidance so project instructions stay accurate, concise, and useful to Sage.",
+      "version": "0.1.0",
+      "category": "development",
+      "source": "./plugins/sage-project-guidance",
+      "author": {
+        "name": "DevBlock Technologies",
+        "url": "https://www.devblocktechnologies.com"
+      },
+      "capabilities": ["skills"],
+      "verified": true
+    },
+    {
+      "name": "sage-plugin-development",
+      "description": "Create Sage plugins that match the official manifest, runtime capabilities, security expectations, and marketplace conventions.",
+      "version": "0.1.0",
+      "category": "development",
+      "source": "./plugins/sage-plugin-development",
+      "author": {
+        "name": "DevBlock Technologies",
+        "url": "https://www.devblocktechnologies.com"
+      },
+      "capabilities": ["skills"],
+      "verified": true
     }
   ]
 }

@@ -1,0 +1,12 @@
+{
+  "$schema": "../../../schemas/plugin.schema.json",
+  "name": "sage-frontend-design",
+  "description": "Design and build polished, distinctive web interfaces that fit the product, audience, and existing codebase.",
+  "version": "0.1.0",
+  "author": {
+    "name": "DevBlock Technologies",
+    "url": "https://www.devblocktechnologies.com"
+  },
+  "license": "MIT",
+  "keywords": ["frontend", "design", "ui", "ux", "web"]
+}

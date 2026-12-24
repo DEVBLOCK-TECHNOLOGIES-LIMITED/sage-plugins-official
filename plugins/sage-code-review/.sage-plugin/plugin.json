@@ -1,0 +1,15 @@
+{
+  "$schema": "../../../schemas/plugin.schema.json",
+  "name": "sage-code-review",
+  "description": "Review code changes for concrete bugs, regressions, security risks, and maintainability issues with evidence-based findings.",
+  "version": "0.1.0",
+  "author": {
+    "name": "DevBlock Technologies",
+    "url": "https://www.devblocktechnologies.com"
+  },
+  "license": "MIT",
+  "keywords": [
+    "code-review",
+    "development"
+  ]
+}

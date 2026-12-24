@@ -1,0 +1,15 @@
+{
+  "$schema": "../../../schemas/plugin.schema.json",
+  "name": "sage-project-guidance",
+  "description": "Audit and improve repository guidance so project instructions stay accurate, concise, and useful to Sage.",
+  "version": "0.1.0",
+  "author": {
+    "name": "DevBlock Technologies",
+    "url": "https://www.devblocktechnologies.com"
+  },
+  "license": "MIT",
+  "keywords": [
+    "project-guidance",
+    "development"
+  ]
+}
